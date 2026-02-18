@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Math Fast Tools</string>
+
+    <!-- Fragment Titles -->
+    <string name="percentage_calculator">Percentage Calculator</string>
+    <string name="fraction_simplifier">Fraction Simplifier</string>
+    <string name="equation_solver">Equation Solver (ax + b = c)</string>
+    <string name="multiplication_practice">Multiplication Practice</string>
+    <string name="prime_number_checker">Prime Number Checker</string>
+    <string name="average_median_calculator">Average &amp; Median Calculator</string>
+
+    <!-- Common -->
+    <string name="calculate">Calculate</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="reset">Reset</string>
+    <string name="copied">Copied!</string>
+    <string name="share_result">Share Result</string>
+
+    <!-- Percentage Fragment -->
+    <string name="percentage">Percentage</string>
+    <string name="of_what_value">Of what value?</string>
+    <string name="percentage_hint">Percentage (%%)</string>
+    <string name="of_what_value_hint">Of what value?</string>
+    <string name="enter_both_values">Please enter both values</string>
+    <string name="invalid_input">Invalid input</string>
+
+    <!-- Fraction Fragment -->
+    <string name="numerator_hint">Numerator</string>
+    <string name="denominator_hint">Denominator</string>
+    <string name="simplify">Simplify</string>
+    <string name="denominator_cannot_be_zero">Denominator cannot be zero</string>
+
+    <!-- Equation Fragment -->
+    <string name="value_of_a_hint">Value of a</string>
+    <string name="value_of_b_hint">Value of b</string>
+    <string name="value_of_c_hint">Value of c</string>
+    <string name="solve_for_x">Solve for x</string>
+    <string name="a_cannot_be_zero">\'a\' cannot be zero</string>
+    <string name="enter_all_values">Please enter all values</string>
+
+    <!-- Multiplication Fragment -->
+    <string name="from_hint">From (e.g., 1)</string>
+    <string name="to_hint">To (e.g., 10)</string>
+    <string name="generate">Generate</string>
+    <string name="reveal_answer">Reveal Answer</string>
+    <string name="new_problem">New</string>
+    <string name="enter_a_range">Please enter a range</string>
+    <string name="from_value_cannot_be_greater">\'From\' value cannot be greater than \'To\' value</string>
+
+    <!-- Prime Checker Fragment -->
+    <string name="enter_a_number">Enter a number</string>
+    <string name="check">Check</string>
+    <string name="is_a_prime_number"> is a prime number</string>
+    <string name="is_not_a_prime_number"> is not a prime number</string>
+
+    <!-- Average Median Fragment -->
+    <string name="enter_numbers_comma_separated">Enter numbers (comma-separated)</string>
+    <string name="please_enter_numbers">Please enter numbers</string>
+    <string name="invalid_input_comma_separated">Invalid input. Please enter comma-separated numbers.</string>
+    <string name="average">Average: </string>
+    <string name="median">Median: </string>
+</resources>

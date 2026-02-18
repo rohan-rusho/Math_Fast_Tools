@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_percentage"
+        android:icon="@drawable/ic_percentage"
+        android:title="Percentage" />
+    <item
+        android:id="@+id/navigation_fraction"
+        android:icon="@drawable/ic_fraction"
+        android:title="Fraction" />
+    <item
+        android:id="@+id/navigation_equation"
+        android:icon="@drawable/ic_equation"
+        android:title="Equation" />
+    <item
+        android:id="@+id/navigation_multiply"
+        android:icon="@drawable/ic_multiply"
+        android:title="Multiply" />
+    <item
+        android:id="@+id/navigation_prime"
+        android:icon="@drawable/ic_prime"
+        android:title="Prime" />
+    <item
+        android:id="@+id/navigation_average"
+        android:icon="@drawable/ic_average"
+        android:title="Average" />
+</menu>
